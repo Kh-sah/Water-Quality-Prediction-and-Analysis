@@ -1,3 +1,9 @@
+🌐 **Live Demo:** [Water Potability Testing – Open Website](https://water-quality-prediction-and-analysis.onrender.com/)
+
+📂 **GitHub Repository:** [Water Quality Prediction and Analysis](https://github.com/Kh-sah/Water-Quality-Prediction-and-Analysis)
+
+---
+
 
 # 💧 Water Quality Prediction and Analysis
 
